@@ -1,3 +1,4 @@
 Welcome to the Lemieuxlaw Law firm Barrie!
+[Family Lawyers Barrie](https://lemieuxlaw.ca/family-law/barrie-family-lawyers/)
 Legitimate questions are normal in the work environment. Nonetheless, workers, just as managers, are not all around prepared in business law. Here comes the part of the work legal advisors. They help the two businesses and representatives on issues of work laws that are disregarded. Their motivation is to guarantee that the businesses and representatives are agreeable with all the work environment laws and that the two players are dealt with reasonably. Business legal advisors assist you with recording a case and even speak to you in it. Beneath we have put forth an attempt to enroll a few zones that request a work attorney's recruiting for the situation.
 [Employment Lawyer barrie](https://lemieuxlaw.ca/employment-law/)
